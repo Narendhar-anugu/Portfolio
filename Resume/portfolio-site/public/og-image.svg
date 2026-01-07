@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0B5FFF"/>
+  <g fill="#fff" font-family="Inter, sans-serif">
+    <text x="70" y="180" font-size="56" font-weight="700">Narendhar Anugu</text>
+    <text x="70" y="240" font-size="28">Power Platform & SharePoint Developer</text>
+  </g>
+  <g transform="translate(900,420)" fill="#00C2A8">
+    <rect width="220" height="120" rx="12" />
+    <text x="110" y="70" font-family="Inter, sans-serif" font-size="36" text-anchor="middle" fill="#06364A">PL-400</text>
+  </g>
+</svg>

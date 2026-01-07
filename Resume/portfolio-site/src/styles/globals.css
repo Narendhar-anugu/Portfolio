@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Space+Grotesk:wght@400;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  --primary: #0B5FFF;
+  --accent: #00C2A8;
+  --neutral: #0F172A;
+  --muted: #F3F4F6;
+}
+
+html,body,#__next{height:100%;}
+
+body{
+  @apply bg-white font-body;
+  color: #0F172A;
+}
+
+h1,h2,h3{font-family: 'Space Grotesk', Inter, system-ui, sans-serif}
+
+.dark body{
+  background-color:#0F172A;
+  color:#E6EEF6;
+}
+
+.container{
+  @apply max-w-6xl mx-auto px-6;
+}
+
+.hero-title{font-family:var(--font-heading);}
